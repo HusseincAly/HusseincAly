@@ -3,9 +3,9 @@
 QA engineer at **IBM**, focused on test automation and quality for large enterprise applications.
 
 ## What I do
-- 🧪 **Test automation:** UI and API frameworks in Java + Playwright, using Page Object Model and API chaining
-- 📋 **QA Test lead:** test planning, UAT and regression cycles, defect follow-up, go/no-go evidence
-- 🛠️ **Tooling:** small macOS apps in Swift that make day-to-day QA work faster
+- **Test automation:** UI and API frameworks in Java + Playwright, using Page Object Model and API chaining
+- **QA Test lead:** test planning, UAT and regression cycles, defect follow-up, go/no-go evidence
+- **Tooling:** small macOS apps in Swift that make day-to-day QA work faster
 
 ## Toolbox
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
