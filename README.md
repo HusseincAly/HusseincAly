@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Hussein
 
-<!--
-**HusseincAly/HusseincAly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer at **IBM**, focused on test automation and quality for large enterprise applications.
 
-Here are some ideas to get you started:
+## What I do
+- 🧪 **Test automation:** UI and API frameworks in Java + Playwright, using Page Object Model and API chaining
+- 📋 **QA Test lead:** test planning, UAT and regression cycles, defect follow-up, go/no-go evidence
+- 🛠️ **Tooling:** small macOS apps in Swift that make day-to-day QA work faster
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## Currently
+- Building out a data-driven Java + Playwright framework
+- Experimenting with local, no-subscription AI tooling on macOS
+
+## Find me
+- 📫 Reach me via GitHub
+
+<sub>Quality isn't a phase, it's a habit.</sub>
